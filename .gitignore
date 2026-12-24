@@ -1,0 +1,10 @@
+# Local executable; download/unzip Inngest separately
+inngest.exe
+
+# Local environment and generated Python files
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/

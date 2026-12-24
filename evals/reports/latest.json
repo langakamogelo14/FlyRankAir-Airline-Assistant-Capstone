@@ -1,0 +1,7 @@
+{
+  "total": 16,
+  "category_accuracy": 0.938,
+  "urgency_accuracy": 1.0,
+  "schema_pass_rate": 1.0,
+  "avg_latency_ms": 0.01
+}

@@ -1,0 +1,8 @@
+.venv
+inngest.exe
+__pycache__
+*.pyc
+.pytest_cache
+logs
+.git
+.vscode

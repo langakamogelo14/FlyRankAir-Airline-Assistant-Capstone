@@ -1,0 +1,16 @@
+{"text": "My flight SA101 from JNB to CPT was delayed by 4 hours.", "category": "flight_delay_cancellation", "urgency": "high"}
+{"text": "The airline cancelled my flight tonight without rebooking me.", "category": "flight_delay_cancellation", "urgency": "high"}
+{"text": "I need to cancel my trip next Tuesday and change dates.", "category": "booking_modification", "urgency": "normal"}
+{"text": "Please reschedule my booking from Friday to Monday.", "category": "booking_modification", "urgency": "normal"}
+{"text": "I was charged twice for the same flight booking.", "category": "refunds_billing", "urgency": "high"}
+{"text": "Where is the refund for my cancelled ticket from last week?", "category": "refunds_billing", "urgency": "high"}
+{"text": "My suitcase never arrived at baggage claim in Cape Town.", "category": "baggage_issue", "urgency": "high"}
+{"text": "My luggage was damaged during the flight.", "category": "baggage_issue", "urgency": "high"}
+{"text": "Can I upgrade my economy seat to business class?", "category": "seat_cabin_upgrade", "urgency": "normal"}
+{"text": "I paid for a first class upgrade but still have an economy seat.", "category": "seat_cabin_upgrade", "urgency": "normal"}
+{"text": "My boarding pass is missing and the gate closes in 40 minutes!", "category": "checkin_boarding", "urgency": "critical"}
+{"text": "I cannot complete online check-in for my flight.", "category": "checkin_boarding", "urgency": "critical"}
+{"text": "My frequent flyer miles were not credited after my trip.", "category": "loyalty_account", "urgency": "low"}
+{"text": "How do I redeem my loyalty points for a voucher?", "category": "loyalty_account", "urgency": "low"}
+{"text": "What is the carry-on weight limit for domestic flights?", "category": "general_inquiry", "urgency": "low"}
+{"text": "Do you offer vegetarian meal options on board?", "category": "general_inquiry", "urgency": "low"}
